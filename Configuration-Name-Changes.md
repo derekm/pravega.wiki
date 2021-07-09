@@ -2,7 +2,7 @@
 
 # Overview
 
-The above PR replaced most of the old configuration item names with new names, according to the new [Configuration Naming Guidelines](https://github.com/pravega/pravega/wiki/Configuration-Naming-Guidelines). The next section lists both the old and new configuration names side-by-side. 
+The above PR replaced most of the old configuration item names with new names, according to the new [Configuration Naming Guidelines](Configuration-Naming-Guidelines). The next section lists both the old and new configuration names side-by-side. 
 
 **Note about backward compatibility:**
 * As of v0.8, old configuration names are deprecated but continue to work. At a later point, old configurations will be removed, so prefer using new names going forward.

@@ -116,4 +116,4 @@ EOF
 // command to check if pvc is created
 kubectl get pvc
 ```
-Once the pvc is created the user can run system tests on minkube by following the steps mentioned @ https://github.com/pravega/pravega/wiki/Kubernetes-Based-System-Test-Framework#commands
+Once the pvc is created the user can run system tests on minkube by following the steps mentioned @ Kubernetes-Based-System-Test-Framework#commands

@@ -30,7 +30,7 @@ Here are a few examples from the current scheme:
 2. `MarketData/Prices` - A stream with name `Prices` under the same scope.
 3. `MarketData/PriceChangeCalculator` - A reader group with name `PriceChangeCalculator` in the same scope, which reads from a specified stream in the same scope.
 
-More examples can be found [here](https://github.com/pravega/pravega/wiki/Pravega-Controller-Authorization-Model-Reference).
+More examples can be found [here](Pravega-Controller-Authorization-Model-Reference).
 
 ## Problems With the Current Resource String Format
 

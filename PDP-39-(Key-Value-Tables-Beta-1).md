@@ -78,7 +78,7 @@ Here is the proposal on how they may be implemented:
 
 ### Data Path
 User-visible API:
-- We create a `KeyValueTable` in the Client. This will expose the data-path APIs that are exposed to the user. See [Data Plane API](https://github.com/pravega/pravega/wiki/PDP-39-Key-Value-Tables#data-plane) below.
+- We create a `KeyValueTable` in the Client. This will expose the data-path APIs that are exposed to the user. See [Data Plane API](PDP-39-(Key-Value-Tables)#data-plane) below.
 - The `KeyValueTable` will keep instances of the `TableSegment` interface (one per owned/active `TableSegment`) to which it will delegate the requests. 
 - The `TableSegment` interface currently under implementation [Issue 4333](https://github.com/pravega/pravega/issues/4333). It will be built based on the existing code in [SegmentHelper.java](https://github.com/pravega/pravega/blob/master/controller/src/main/java/io/pravega/controller/server/SegmentHelper.java) class in the Controller. This PDP will not change the `SegmentHelper.java` to use this new API.
 

@@ -36,8 +36,8 @@ Implement new ChunkStorage for other blob cloud storage providers including Amaz
 
 ### Internal API changes
 * Tier-2 storage providers 
-  * Operate only at chunk level. No fencing required. [See more details here.](https://github.com/pravega/pravega/wiki/PDP-34:-Simplified-Tier-2#tier-2-storage-providers-operate-only-at-chunk-level ) 
-  * Need to implement `ChunkStorage` interface. Optionally can extend `BaseChunkStorage`.   [See more details here.](https://github.com/pravega/pravega/wiki/PDP-34:-Simplified-Tier-2#api-contracts).
+  * Operate only at chunk level. No fencing required. [See more details here.](PDP-34-(Simplified-Tier-2)#tier-2-storage-providers-operate-only-at-chunk-level)
+  * Need to implement `ChunkStorage` interface. Optionally can extend `BaseChunkStorage`.   [See more details here.](PDP-34-(Simplified-Tier-2)#api-contracts).
 ### Internal Functionality changes
 * Storage related metadata
   * All storage related metadata is stored in table segments.
@@ -46,7 +46,7 @@ Implement new ChunkStorage for other blob cloud storage providers including Amaz
   * Functionality in `RollingStorage` will be implemented by `ChunkedSegmentStorage`.
   * `AsyncStorageWrapper` and `SyncStorage` will no longer be needed.
 * Changes to how segment store handles failover. 
-  *  [See more details here.] (https://github.com/pravega/pravega/wiki/PDP-34:-Simplified-Tier-2#segment-store-failover )
+  *  [See more details here.] (PDP-34-(Simplified-Tier-2)#segment-store-failover )
 ## Discarded Approaches
 ### Patching existing code.
 As explained above, the goal is to have immutable Tier 2 Chunks. A simple way to achieve this is to have RollingStorage create a new chunk (rollover) every time openWrite is invoked. However, that will solve only half the problem. In order to map offsets to Chunks, RollingStorage needs to store a Header Chunk, where new Data Chunk offsets and names are continuously appended. This is a very small and fragmented file (appends are less than 100 bytes in length), but the problem is that this Header Chunk is shared across multiple instances of the same Segment Container, so we are not really resolving anything.

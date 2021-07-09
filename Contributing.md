@@ -34,12 +34,12 @@ Pravega really encourages anyone to contribute and to make our system better. We
 
 # Issues and Pull requests
 To produce a pull request against Pravega, follow these steps:
-- **Create an issue**: Create an issue and describe what you are trying to solve. It doesn't matter whether it is a new feature, a bug fix, or an improvement. **All pull requests need to be associated to an issue**. See more here: [Creating an issue](https://github.com/pravega/pravega/wiki/Contributing#creating-an-issue)
+- **Create an issue**: Create an issue and describe what you are trying to solve. It doesn't matter whether it is a new feature, a bug fix, or an improvement. **All pull requests need to be associated to an issue**. See more here: [Creating an issue](Contributing#creating-an-issue)
 - **Issue branch**: Create a new branch on your fork of the repository. Typically, you need to branch off master, but there could be exceptions. To branch off `master`, use `git checkout master; git checkout -b <new-branch-name>`.
 - **Push the changes**: To be able to create a pull request, push the changes to origin: `git push --set-upstream origin <new-branch-name>`. I'm assuming that `origin` is your personal repo, _e.g._, `fpj/pravega.git`.
 - **Branch name**: Use the following pattern to create your new branch name: `issue-number-description`, _e.g._, `issue-1023-reformat-testutils`.
 - **Create a pull request**: Github gives you the option of creating a pull request. Give it a title following this format `Issue ###: Description`, _e.g., `Issue 1023: Reformat testutils`. If your PR covers more than one issue, use the format `Issues 123, 456: Description`. Follow the guidelines in the description and try to provide as much information as possible to help the reviewer understand what is being addressed. It is important that you try to do a good job with the description to make the job of the code reviewer easier. A good description not only reduces review time, but also reduces the probability of a misunderstanding with the pull request.
-- **Merging**: If you are a committer, see this document: [Guidelines for Committers](https://github.com/pravega/pravega/wiki/Guidelines-for-committers)
+- **Merging**: If you are a committer, see this document: [Guidelines for Committers](Guidelines-for-committers)
 
 Another important point to consider is how to keep up with changes against the base the branch (the one your pull request is comparing against). Let's assume that the base branch is `master`. To make sure that your changes reflect the recent commits, we recommend that you rebase frequently. The command we suggest you use is:
 
@@ -417,7 +417,7 @@ In some instances, providing a test case is really hard if not impossible, so it
 
 We also have a framework for system tests. Consider writing system tests to see how it runs in a real cluster.
 
-In addition, we have a tool that we can use for local stress testing and correctness testing (if you do not have access to a real cluster or want to debug locally). See [Local Stress Testing](https://github.com/pravega/pravega/wiki/Local-Stress-Testing).
+In addition, we have a tool that we can use for local stress testing and correctness testing (if you do not have access to a real cluster or want to debug locally). See [Local Stress Testing](Local-Stress-Testing).
 
 ## Test timeouts
 We don't want a broken test case with say a deadlock preventing a build from completing indefinitely. To avoid such situations, we typically add timeouts to test case. A fine-grained way of adding a `timeout` value is to set a parameter along with the `@Test` annotation like this:

@@ -1,4 +1,4 @@
-**THIS PAGE IS DEPRECATED. CHECK OUT OUR [HOW TO RELEASE PAGE](https://github.com/pravega/pravega/wiki/How-to-release) INSTEAD.**
+**THIS PAGE IS DEPRECATED. CHECK OUT OUR [HOW TO RELEASE PAGE](How-to-release) INSTEAD.**
 
 # Creating a Release of Pravega
 In order to perform a release of pravega, you will need the following:

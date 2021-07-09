@@ -87,7 +87,7 @@ Here are some advance features offered by Message Queuing systems that are curre
 * Seek and replay: Rewind your backlog to any point in time or a snapshot, giving the ability to reprocess the messages and Fast forward to discard outdated data. 
 * Delay Queues - Ability to delay the delivery of messages for a certain time period since they were published. (Provided by SQS and Pulsar)
 * Tagging support: ex: cost allocation tags in case of SQS. - It should be possible to implement this with KVTables.
-* Support for large messages - In the works - https://github.com/pravega/pravega/wiki/PDP-43-Large-Events
+* Support for large messages - In the works - PDP-43-(Large-Events)
 * Design
 Currently Pravega is a pull based system, and moving to a push based architecture does not seem to provide any advantages with Message Queuing use-cases.
 

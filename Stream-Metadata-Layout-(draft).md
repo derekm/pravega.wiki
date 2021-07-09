@@ -1,6 +1,6 @@
 Stream metadata is primarily stored in Table Segments. Here we summarize the main data structures used for stream metadata, and the main reference used to extract this information is this PDP:
 
-https://github.com/pravega/pravega/wiki/PDP-32:-Improve-scalability-of-Controller-Metadata
+[Improve-scalability-of-Controller-Metadata](PDP-32-(Improve-Scalability-of-Controller-Metadata).md)
 
 Three data structures that are present for all streams are:
 

@@ -57,7 +57,7 @@ The goal of this test is to verify TLS and auth in Pravega standalone mode clust
    ```
 4. Start the Standalone mode cluster. `./gradlew startStandalone`
 
-5. Now, run [client side tasks for verifying TLS and Auth](https://github.com/pravega/pravega/wiki/Basics-of-Verifying-Pravega-Security#client-side-tasks-for-verifying-tls-and-auth).
+5. Now, run [client side tasks for verifying TLS and Auth](Basics-of-Verifying-Pravega-Security#client-side-tasks-for-verifying-tls-and-auth).
 
 ## Test #2: Verify security in distributed mode cluster using Docker Compose
 
@@ -221,7 +221,7 @@ segmentstore:
   ``` 
 4. Launch a cluster using steps described [here](https://github.com/pravega/pravega/tree/master/docker/compose). 
 
-5. Now, run [client side tasks for verifying TLS and Auth](https://github.com/pravega/pravega/wiki/Basics-of-Verifying-Pravega-Security#client-side-tasks-for-verifying-tls-and-auth).
+5. Now, run [client side tasks for verifying TLS and Auth](Basics-of-Verifying-Pravega-Security#client-side-tasks-for-verifying-tls-and-auth).
 
 ## Client-side tasks for verifying TLS and Auth
 
