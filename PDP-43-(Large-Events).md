@@ -1,6 +1,6 @@
 **Status: POSTPONED.**
 
-See [PDP-43A](https://github.com/pravega/pravega/wiki/PDP-43A-Large-Events-(Simplified)) for an alternative.
+See [PDP-43A](PDP-43A-(Large-Events-Simplified)) for an alternative.
 
 Discussion and comments in [Issue 5056](https://github.com/pravega/pravega/issues/5056).
 

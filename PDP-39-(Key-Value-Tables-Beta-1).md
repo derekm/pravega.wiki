@@ -1,7 +1,7 @@
 **Status: COMPLETE & MERGED.**
 Discussion and comments in [Issue 4562](https://github.com/pravega/pravega/issues/4562).
 
-Important: This refers to Beta 1 of Key-Value Tables. For Beta 2, please visit [PDP-48](https://github.com/pravega/pravega/wiki/PDP-48-Key-Value-Tables-(Beta-2)).
+Important: This refers to Beta 1 of Key-Value Tables. For Beta 2, please visit [PDP-48](PDP-48-(Key-Value-Tables-Beta-2)).
 
 Table of Contents:
 1. [Motivation](#headers)  

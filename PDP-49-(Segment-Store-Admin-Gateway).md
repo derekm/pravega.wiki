@@ -1,11 +1,11 @@
 Table of Contents:
-- [Motivation](https://github.com/pravega/pravega/wiki/PDP-49:-Segment-Store-Admin-Gateway#motivation)
-- [Requirements](https://github.com/pravega/pravega/wiki/PDP-49:-Segment-Store-Admin-Gateway#requirements)
-- [Design](https://github.com/pravega/pravega/wiki/PDP-49:-Segment-Store-Admin-Gateway#design)
-- [Assumptions](https://github.com/pravega/pravega/wiki/PDP-49:-Segment-Store-Admin-Gateway#assumptions)
-- [Limitations](https://github.com/pravega/pravega/wiki/PDP-49:-Segment-Store-Admin-Gateway#limitations)
-- [Discarded Approaches](https://github.com/pravega/pravega/wiki/PDP-49:-Segment-Store-Admin-Gateway#discarded-approaches)
-- [References](https://github.com/pravega/pravega/wiki/PDP-49:-Segment-Store-Admin-Gateway#references)
+- [Motivation](PDP-49-(Segment-Store-Admin-Gateway)#motivation)
+- [Requirements](PDP-49-(Segment-Store-Admin-Gateway)#requirements)
+- [Design](PDP-49-(Segment-Store-Admin-Gateway)#design)
+- [Assumptions](PDP-49-(Segment-Store-Admin-Gateway)#assumptions)
+- [Limitations](PDP-49-(Segment-Store-Admin-Gateway)#limitations)
+- [Discarded Approaches](PDP-49-(Segment-Store-Admin-Gateway)#discarded-approaches)
+- [References](PDP-49-(Segment-Store-Admin-Gateway)#references)
 
 # Motivation
 As the use of Pravega becomes more widespread, the system is tested in more heterogenous scenarios and workloads. As a natural consequence, we have found bugs in the system that that have been proven to be hard to recover, as they could have impacted the internal metadata of Pravega. One of the main roadblocks we have found to recover from these failure is the lack of a low-level interface that enabled developers to understand and repair the current state of the system's metadata. 

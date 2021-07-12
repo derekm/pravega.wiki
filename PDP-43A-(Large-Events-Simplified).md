@@ -1,6 +1,6 @@
 **Status: UNDER REVIEW.**
 
-NOTE: this is an alternative to [PDP-43](https://github.com/pravega/pravega/wiki/PDP-43-Large-Events). PDP-43 is not discarded or otherwise abandoned - this page (PDP-43A) presents an alternate approach to getting this done.
+NOTE: this is an alternative to [PDP-43](PDP-43-(Large-Events)). PDP-43 is not discarded or otherwise abandoned - this page (PDP-43A) presents an alternate approach to getting this done.
 
 Discussion and comments in [Issue 6052](https://github.com/pravega/pravega/issues/6052).
 
@@ -13,20 +13,20 @@ Table of Contents:
 6. [Client and Wire Protocol Changes](#client-and-wire-protocol-changes)
 
 # Motivation
-See [PDP-43](https://github.com/pravega/pravega/wiki/PDP-43-Large-Events#motivation).
+See [PDP-43](PDP-43-(Large-Events)#motivation).
 
 # Requirements
-See [PDP-43](https://github.com/pravega/pravega/wiki/PDP-43-Large-Events#requirements). 
+See [PDP-43](PDP-43-(Large-Events)#requirements). 
 
 Changes:
 - Requirement 2 is relaxed (ingestion speed may not match that of classical appends, as long as it stays within a reasonable range).
 - Requirement 3 is dropped.
 
 # Other Considered Approaches
-See [PDP-43](https://github.com/pravega/pravega/wiki/PDP-43-Large-Events#other-considered-approaches).
+See [PDP-43](PDP-43-(Large-Events)#other-considered-approaches).
 
 # Design
-See [PDP-43](https://github.com/pravega/pravega/wiki/PDP-43-Large-Events#design). The entire design stays the same, except for the changes below.
+See [PDP-43](PDP-43-(Large-Events)#design). The entire design stays the same, except for the changes below.
 
 Changes:
 - Transient Segments are created via a new wire command `CreateTransientSegment`. The `CreateTransientSegment` will name the parent segment. The Segment Store will generate a unique name and enter it into the metadata. This name is _not_ returned to the Client. 
@@ -35,9 +35,9 @@ Changes:
 - If a connection is dropped, the Append Processor will lose its reference to the Transient Segment.
 - Transient Segments are cleaned up periodically (as PDP-43 explains), most likely triggered by `MetadataCleanupService` running in each container.
 - There is no "Merge With Header" operation like PDP-43 asks for. The Transient Segment will be merged as-is using the regular merge command. It is up to the Client/Append Processor to add appropriate Event envelopes for the large event.
-- The section [Writer Side](https://github.com/pravega/pravega/wiki/PDP-43-Large-Events#writer-side) is dropped.
-- The section [Reader Side](https://github.com/pravega/pravega/wiki/PDP-43-Large-Events#reader-side) is dropped.
-- The section [Event Serialization](https://github.com/pravega/pravega/wiki/PDP-43-Large-Events#event-serialization) is dropped.
+- The section [Writer Side](PDP-43-(Large-Events)#writer-side) is dropped.
+- The section [Reader Side](PDP-43-(Large-Events)#reader-side) is dropped.
+- The section [Event Serialization](PDP-43-(Large-Events)#event-serialization) is dropped.
 
 # Segment Store Changes  
 - NameUtils.java

@@ -1,7 +1,7 @@
 **Status: IMPLEMENTED (Release 0.10.0).**
 Discussion and comments in [Issue 5917](https://github.com/pravega/pravega/issues/5917).
 
-Important: This refers to Beta 2 of Key-Value Tables. This builds upon the work that has already been done for Beta 1 ([PDP-39](https://github.com/pravega/pravega/wiki/PDP-39-Key-Value-Tables-(Beta-1))).
+Important: This refers to Beta 2 of Key-Value Tables. This builds upon the work that has already been done for Beta 1 ([PDP-39](PDP-39-(Key-Value-Tables-Beta-1))).
 
 Table of Contents:
 1. [Motivation](#motivation)  

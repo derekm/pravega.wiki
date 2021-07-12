@@ -1,11 +1,11 @@
 Table of Contents:
-- [Motivation](https://github.com/pravega/pravega/wiki/PDP-51:-Segment-Container-Event-Processor#motivation)
-- [Requirements](https://github.com/pravega/pravega/wiki/PDP-51:-Segment-Container-Event-Processor#Requirements)
-- [Design](https://github.com/pravega/pravega/wiki/PDP-51:-Segment-Container-Event-Processor#Design)
-- [Assumptions](https://github.com/pravega/pravega/wiki/PDP-51:-Segment-Container-Event-Processor#Assumptions)
-- [Limitations](https://github.com/pravega/pravega/wiki/PDP-51:-Segment-Container-Event-Processor#Limitations)
-- [Discarded Approaches](https://github.com/pravega/pravega/wiki/PDP-51:-Segment-Container-Event-Processor#iscarded-Approaches)
-- [References](https://github.com/pravega/pravega/wiki/PDP-51:-Segment-Container-Event-Processor#References)
+- [Motivation](PDP-51-(Segment-Container-Event-Processor)#Motivation)
+- [Requirements](PDP-51-(Segment-Container-Event-Processor)#Requirements)
+- [Design](PDP-51-(Segment-Container-Event-Processor)#Design)
+- [Assumptions](PDP-51-(Segment-Container-Event-Processor)#Assumptions)
+- [Limitations](PDP-51-(Segment-Container-Event-Processor)#Limitations)
+- [Discarded Approaches](PDP-51-(Segment-Container-Event-Processor)#Discarded-Approaches)
+- [References](PDP-51-(Segment-Container-Event-Processor)#References)
 
 ## Motivation
 We need to implement a durable queue inside each Segment Container. This should allow internal components (such as SLTS) to queue up delayed/lazy tasks that need not be executed right away but should be executed at one point in the future (ex: chunk cleanup tasks).

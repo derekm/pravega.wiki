@@ -15,7 +15,7 @@
     * [PDP-26: Ingestion Watermarks](PDP-26-(Ingestion-Watermarks))
     * [PDP-27: Admin Tools](PDP-27-(Admin-Tools))
     * [PDP-28: Cross Routing Key Ordering](PDP-28-(Cross-Routing-Key-Ordering))
-    * [PDP-29: Tables](PDP-29-Hash-Table-Segments)
+    * [PDP-29: Tables](PDP-29-(Hash-Table-Segments))
     * [PDP-30: Byte Stream API](PDP-30-(ByteStream-API))
     * [PDP-31: End-to-End Request Tags](PDP-31-(End-to-End-Request-Tags))
     * [PDP-32: Controller Metadata Scalability](PDP-32-(Improve-Scalability-of-Controller-Metadata))
